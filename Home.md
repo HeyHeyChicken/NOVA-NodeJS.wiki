@@ -32,7 +32,7 @@ If you need to change it in the future, you'll have to edit the "/settings.json"
 The first skill that we advise you to install is called "ChatBot".</p>
 <p>1) Head to the "Skills" page.</p>
 <img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Skills.jpg" />
-<p>2) Click on the "ChatBot" skill, then click on the "Install" button.<br/>
-The server and clients should restart.</p>
+<p>2) Click on the "ChatBot" skill, then click on the "Install" button.</p>
 <img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/InstallSkill.jpg" />
-<img src-"https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/ChatBotSkill.png" />
+<p>The server and clients should restart, and a green logo will confirm the installation of your skill.</p>
+<img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/ChatBotSkill.png" />
