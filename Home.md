@@ -9,5 +9,6 @@ Welcome to the NOVA wiki!
 <h2>Getting Started</h2>
 <p>The easiest way to try out NOVA is using <a href="https://git-scm.com/">Git</a>.<br/>After installing Git, open your terminal and run the following commands:</p>
 
-`git clone https://github.com/HeyHeyChicken/NOVA.git
-<br/>abc`
+`git clone https://github.com/HeyHeyChicken/NOVA.git`
+`git clone https://github.com/HeyHeyChicken/NOVA.git`
+`git clone https://github.com/HeyHeyChicken/NOVA.git`
