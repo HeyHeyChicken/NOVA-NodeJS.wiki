@@ -27,7 +27,6 @@ If you need to change it in the future, you'll have to edit the "/settings.json"
 <img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/FirstBootAcceptLicenseAgreement.jpg" />
 <p>4) You can choose your favorite language.</p>
 <img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/FirstBootChooseLanguage.jpg" />
-<img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/FirstBootTuto.jpg" />
 <h3>Install skills</h3>
 <img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Skills.jpg" />
 <img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/InstallSkill.jpg" />
