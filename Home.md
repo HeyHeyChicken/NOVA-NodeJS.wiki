@@ -28,5 +28,10 @@ If you need to change it in the future, you'll have to edit the "/settings.json"
 <p>4) You can choose your favorite language.</p>
 <img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/FirstBootChooseLanguage.jpg" />
 <h3>Install skills</h3>
+<p>If you want to make your assistant useful, you will need to install skills.<br/>
+The first skill that we advise you to install is called "ChatBot".</p>
+<p>1) Head to the "Skills" page.</p>
 <img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Skills.jpg" />
+<p>2) Click on the "ChatBot" skill, then click on the "Install" button.<br/>
+The server and clients should restart.</p>
 <img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/InstallSkill.jpg" />
