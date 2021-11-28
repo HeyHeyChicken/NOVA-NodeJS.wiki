@@ -25,4 +25,9 @@ Unlike other assistant, this one is useless. He only has the capacity to learn s
 If you need to change it in the future, you'll have to edit the "/settings.json".</p>
 <p>3) Now you will have to go to the server (the default address is: <a href="http://localhost:8080/"> http://localhost:8080/</a>) and accept the license agreement.</p>
 <img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/FirstBootAcceptLicenseAgreement.jpg" />
+<p>4) You can choose your favorite language.</p>
+<img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/FirstBootChooseLanguage.jpg" />
+<img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/FirstBootTuto.jpg" />
 <h3>Install skills</h3>
+<img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Skills.jpg" />
+<img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/InstallSkill.jpg" />
