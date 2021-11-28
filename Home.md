@@ -24,5 +24,5 @@ Unlike other assistant, this one is useless. He only has the capacity to learn s
 <p>2) If you start the launcher for the first time, it will ask you if you want to launch a client or/and a server.<br/>
 If you need to change it in the future, you'll have to edit the "/settings.json".</p>
 <p>3) Now you will have to go to the server (the default address is: <a href="http://localhost:8080/"> http://localhost:8080/</a>) and accept the license agreement.</p>
-<img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/LicenseAgreement.jpg" />
+<img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/FirstBootAcceptLicenseAgreement.jpg" />
 <h3>Install skills</h3>
