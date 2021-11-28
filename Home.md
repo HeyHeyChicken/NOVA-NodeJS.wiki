@@ -5,12 +5,24 @@ Welcome to the NOVA wiki!
 </div>
 <h1>Introduction</h1>
 <h2>What is NOVA?</h2>
-<p>NOVA is an assistant created in Node.js. Unlike other assistant, this one is useless. He only has the capacity to learn skills that you will install for him. With this architecture, your assistant can only do what you want, and only communicates with services you have chosen.</p>
+<p>NOVA is an assistant created in <a href="https://nodejs.org/">Node.js.</a><br/>
+Unlike other assistant, this one is useless. He only has the capacity to learn skills that you will install for him. With this architecture, your assistant can only do what you want, and only communicates with services you have chosen.</p>
 <h2>Getting Started</h2>
-<p>The easiest way to try out NOVA is using <a href="https://git-scm.com/">Git</a>.<br/>After installing Git, open your terminal and run the following commands:</p>
+<p>There is only one mandatory thing to install: <a href="https://nodejs.org/">Node.js</a>.<br/></p>
 <h3>Installation</h3>
-<p>1) Clone it directly from GitHub.</p>
+<p>1) The easiest way to try out NOVA is using <a href="https://git-scm.com/">Git</a>.<br/>After installing Git, open your terminal and run the following command:</p>
+
 `git clone https://github.com/HeyHeyChicken/NOVA.git`<br/>
+<p>2) Install packages</p>
+
 `cd NOVA`<br/>
 `npm install`<br/>
+<h3>Usage</h3>
+<p>1) Launch this command.</p>
+
 `node index.js`<br/>
+<p>2) If you start the launcher for the first time, it will ask you if you want to launch a client or/and a server.<br/>
+If you need to change it in the future, you'll have to edit the "/settings.json".</p>
+<p>3) Now you will have to go to the server (the default address is: <a href="http://localhost:8080/"> http://localhost:8080/</a>) and accept the license agreement.</p>
+<img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/LicenseAgreement.jpg" />
+<h3>Install skills</h3>
