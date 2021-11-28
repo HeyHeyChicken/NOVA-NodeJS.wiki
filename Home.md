@@ -7,4 +7,5 @@ Welcome to the NOVA wiki!
 <h2>What is NOVA?</h2>
 <p>NOVA is an assistant created in Node.js. Unlike other assistant, this one is useless. He only has the capacity to learn skills that you will install for him. With this architecture, your assistant can only do what you want, and only communicates with services you have chosen.</p>
 <h2>Getting Started</h2>
-<p>The easiest way to try out NOVA is using <a target="_blank" href="https://git-scm.com/">GIT</a>.</p>
+<p>The easiest way to try out NOVA is using <a href="https://git-scm.com/">Git</a>.</p>
+<p>After installing Git, open your terminal and run the following command:</p>
