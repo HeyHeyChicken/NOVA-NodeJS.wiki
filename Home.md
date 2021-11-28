@@ -35,3 +35,4 @@ The first skill that we advise you to install is called "ChatBot".</p>
 <p>2) Click on the "ChatBot" skill, then click on the "Install" button.<br/>
 The server and clients should restart.</p>
 <img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/InstallSkill.jpg" />
+<img src-"https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/ChatBotSkill.png" />
