@@ -1,7 +1,7 @@
 <h1>Server usage</h1>
 <p>To access the server GUI, please go to <a href="http://localhost:8080">http://localhost:8080</a>.</p>
 <h1>Client(s) usage</h1>
-<p>Initially and in case of debugging, you interact with NOVA with your keyboard! (I know, you don't want to).</p>
+<p>Initially and in case of debugging, you'll interact with NOVA with your keyboard! (I know, you don't want to).</p>
 <p>To access the server GUI, please go to <a href="http://localhost">http://localhost</a>.</p>
 
 
