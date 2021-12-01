@@ -1,29 +1,21 @@
-<h2>Getting Started</h2>
-<p>There is only one mandatory thing to install: <a href="https://nodejs.org/">Node.js</a>.<br/></p>
-<h3>Installation</h3>
-<p>1) The easiest way to try out NOVA is using <a href="https://git-scm.com/">Git</a>.<br/>After installing Git, open your terminal and run the following command:</p>
+<p><b>/!\ This is a beta release! /!\</b><br/>It is subject to changes, we advise you to disable the automatic update (/settings.json), and to check the installations and skill updates before install in the event of production.
+</p>
+
+What you need to install before:
+* [Node.js](https://nodejs.org/) (obligatory)
+* [Git](https://git-scm.com/) (advised)
+
+<h1>Common setup instructions (Server & Client)</h1>
+<p>1) Download NOVA from GitHu with the following command:</p>
 
 `git clone https://github.com/HeyHeyChicken/NOVA.git`<br/>
+<p>1.bis) Or go to the <a href="https://github.com/HeyHeyChicken/NOVA">NOVA's GitHub page</a>, click on "Code", then "Download ZIP".</p>
 <p>2) Install packages</p>
 
 `cd NOVA`<br/>
 `npm install`<br/>
-<h3>Usage</h3>
-<p>1) Launch this command.</p>
+<p>3) When you launch this command, you start NOVA's launcher.</p>
 
 `node index.js`<br/>
-<p>2) If you start the launcher for the first time, it will ask you if you want to launch a client or/and a server.<br/>
+<p>4) If you start the launcher for the first time, it will ask you if you want to launch a server or/and a client.<br/>
 If you need to change it in the future, you'll have to edit the "/settings.json".</p>
-<p>3) Now you will have to go to the server (the default address is: <a href="http://localhost:8080/"> http://localhost:8080/</a>) and accept the license agreement.</p>
-<img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/FirstBootAcceptLicenseAgreement.jpg" />
-<p>4) You can choose your favorite language.</p>
-<img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/FirstBootChooseLanguage.jpg" />
-<h3>Install skills</h3>
-<p>If you want to make your assistant useful, you will need to install skills.<br/>
-The first skill that we advise you to install is called "ChatBot".</p>
-<p>1) Head to the "Skills" page.</p>
-<img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Skills.jpg" />
-<p>2) Click on the "ChatBot" skill, then click on the "Install" button.</p>
-<img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/InstallSkill.jpg" />
-<p>The server and clients should restart, and a green logo will confirm the installation of your skill.</p>
-<img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/ChatBotSkill.png" />
