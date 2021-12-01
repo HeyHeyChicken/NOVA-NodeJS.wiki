@@ -5,8 +5,10 @@ Welcome to the NOVA wiki!
 </div>
 <h1>Introduction</h1>
 <h2>What is NOVA?</h2>
-<p>NOVA is an assistant created in <a href="https://nodejs.org/">Node.js.</a><br/>
-Unlike other assistant, this one is useless. He only has the capacity to learn skills that you will install for him. With this architecture, your assistant can only do what you want, and only communicates with services you have chosen.</p>
+<p>NOVA is an open source virtual assistant created in <a href="https://nodejs.org/">Node.js</a> that can run entirely offline.<br/>
+Unlike other assistant, this one is useless. It only has the capacity to learn skills that you will install for him. With this architecture, your assistant can only do what you want, and only communicates with services you have chosen.</p>
+<h2>What do I need?</h2>
+<p>To start, you just need computer (it can be a Windows, a Mac, an Ubuntu, a Raspberry...), but we recommend that you have speakers and a microphone.</p>
 <h2>Getting Started</h2>
 <p>There is only one mandatory thing to install: <a href="https://nodejs.org/">Node.js</a>.<br/></p>
 <h3>Installation</h3>
