@@ -1,4 +1,4 @@
-<p><b>/!\ This is a beta release! /!\</b><br/>It is subject to changes, we advise you to disable the automatic update (/settings.json), and to check the installations and skill updates before install in the event of production.
+<p><b>/!\ This is a beta release! /!\</b><br/>It is subject to changes, we advise you to disable the automatic update (/settings.json), and to check the installations and skill updates before install in production.
 </p>
 
 What you need to install before:
