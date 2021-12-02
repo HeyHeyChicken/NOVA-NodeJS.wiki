@@ -13,6 +13,9 @@ The first skill that we advise you to install is called "ChatBot".</p>
 <img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/InstallSkill.jpg" />
 <p>The server and clients should restart, and a green logo will confirm the installation of your skill.</p>
 <img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/ChatBotSkill.png" />
+<h2>Dashboard</h2>
+<p>On this page, you can choose settings that are common to your entire installation.</p>
+<img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Settings.jpg" />
 <h1>Client(s) usage</h1>
 <p>Initially and in case of debugging, you'll interact with NOVA with your keyboard! (I know, you don't want to).</p>
 <p>To access the server GUI, please go to <a href="http://localhost">http://localhost</a>.</p>
