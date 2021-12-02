@@ -6,7 +6,7 @@ What you need to install before:
 * [Git](https://git-scm.com/) (advised)
 
 <h1>Common setup instructions (Server & Client)</h1>
-<p>1) Download NOVA from GitHu with the following command:</p>
+<p>1) Download NOVA from GitHub with the following command:</p>
 
 `git clone https://github.com/HeyHeyChicken/NOVA.git`<br/>
 <p>1.bis) Or go to the <a href="https://github.com/HeyHeyChicken/NOVA">NOVA's GitHub page</a>, click on "Code", then "Download ZIP".</p>
