@@ -3,7 +3,7 @@
 To access the server GUI, please go to <a href="http://localhost:8080">http://localhost:8080</a>.</p>
 <h2>Dashboard</h2>
 <p>On the dashboard, you will find the list of clients connected to it. You can give them a name for each one, this nomination is useful for certain skills.</p>
-<img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Dashboard.jpg" />
+<img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/ServerDashboard.jpg" />
 <h2>Skills</h2>
 <p>If you want to make your assistant useful, you will need to install skills.<br/>
 The first skill that we advise you to install is called "ChatBot".</p>
@@ -19,3 +19,5 @@ The first skill that we advise you to install is called "ChatBot".</p>
 <h1>Client(s) usage</h1>
 <p>Initially and in case of debugging, you'll interact with NOVA with your keyboard! (I know, you don't want to).</p>
 <p>To access the server GUI, please go to <a href="http://localhost">http://localhost</a>.</p>
+<img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/ClientDashboard.jpg" />
+<img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/ChatDashboard.jpg" />
