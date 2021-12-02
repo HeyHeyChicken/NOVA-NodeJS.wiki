@@ -1,4 +1,6 @@
-<h1>Developer guide</h1>
+<h1>Thank you</h1>
+<p>First of all, thank you for your interest in contributing to the development of the NOVA Assistant.<br/>
+Any help, whether in development, ergonomics, translation or ideas is welcome.</p>
 <h2>Create your own skill</h2>
 <p>Your assistant is lacking in functionality? Can't find what you are looking for in the skills list or on GitHub?<br/>
 We will learn how to create your first module.</p>
