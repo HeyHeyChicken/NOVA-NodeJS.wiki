@@ -18,6 +18,8 @@ The first skill that we advise you to install is called "ChatBot".</p>
 <img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Settings.jpg" />
 <h1>Client(s) usage</h1>
 <p>Initially and in case of debugging, you'll interact with NOVA with your keyboard! (I know, you don't want to).</p>
-<p>To access the server GUI, please go to <a href="http://localhost">http://localhost</a>.</p>
+<p>To access the client GUI, please go to <a href="http://localhost">http://localhost</a>.<br/>
+On the dashboard, you will find graphic elements added by certain skills. In this example, you see the GUI of the "Spotify" skill.</p>
 <img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/ClientDashboard.jpg" />
-<img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/ChatDashboard.jpg" />
+<p>To communicate with NOVA, you can do so in writing in the "Chat" tab. You can install a skill which will allow you to talk to NOVA, this tab will simply be used in case of debugging, it keeps the history of your conversations.</p>
+<img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Chat.jpg" />
