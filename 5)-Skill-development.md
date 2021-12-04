@@ -2,7 +2,7 @@
 <p>We have created an empty skill for you which we have called "Blank Skill" which <a href="https://github.com/HeyHeyChicken/NOVA-Blank-Skill">you can find here</a>.<br/>It is from this skill that we will base our work.</p>
 <p>Here is the architecture of the skill that we will explain.</p>
 <ul>
-    <li><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/folder.png"/>NOVA-Blank-Skill</li>
+    <li><a href="#nova-blank-skill"><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/folder.png"/>NOVA-Blank-Skill</a></li>
     <ul>
         <li><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/folder.png"/>resources</li>
         <ul>
