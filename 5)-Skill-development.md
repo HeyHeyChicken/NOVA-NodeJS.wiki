@@ -15,9 +15,9 @@
 <p>Just like a web page with a thoughtfully-designed interface is much more pleasant to use, a Skill with a well-designed voice interface is a delight, not a chore, to use. You should anticipate the task the user is trying to accomplish, and how to make that as straightforward as possible.</p>
 <p>If you have an idea for a Skill, it's a great idea to join our <a href="https://discord.gg/pkWbhDn">Discord</a> and share what your plans are. You'll be able to get constructive and helpful feedback on your Skill from an experienced community.</p>
 <h1>Skill terminology</h1>
-<p>Make sure to check our Glossary to understand all the terms used in relation with skills.</p>
+<p>Make sure to check this glossary to understand all the terms used in relation with skills.</p>
 <ul>
-    <li>hotword: The word you speak to wake NOVA, to make it listen to you.</li>
+    <li><b>hotword</b>: The word you speak to wake NOVA, to make it listen to you.</li>
     <li>skill: An aptitude for NOVA to do something with what you asked it.</li>
     <li>utterance: A phrase spoken by the user, after saying the hotword.</li>
     <li>intent: After catching an utterance NOVA turns it into an intent which represents the action the user asked it to do.</li>
