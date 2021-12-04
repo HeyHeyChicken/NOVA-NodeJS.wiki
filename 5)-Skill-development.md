@@ -16,3 +16,13 @@
 <p>If you have an idea for a Skill, it's a great idea to join our <a href="https://discord.gg/pkWbhDn">Discord</a> and share what your plans are. You'll be able to get constructive and helpful feedback on your Skill from an experienced community.</p>
 <h1>Skill terminology</h1>
 <p>Make sure to check our Glossary to understand all the terms used in relation with skills.</p>
+<ul>
+    <li>hotword: The word you speak to wake NOVA, to make it listen to you.</li>
+    <li>skill: An aptitude for NOVA to do something with what you asked it.</li>
+    <li>utterance: A phrase spoken by the user, after saying the hotword.</li>
+    <li>intent: After catching an utterance NOVA turns it into an intent which represents the action the user asked it to do.</li>
+    <li>STT: Speech To Text is a component used to capture human speech and turn it into text</li>
+    <li>TTS: Text To Speech is a component used to turn text into an audio file, a voice.</li>
+    <li>Server: The main unit runs the heavy stuff, it's the machine on which NOVA is installed.</li>
+    <li>Client: Clients need less resources than the server, making them less expensive, they provide at least a microphone and speaker in your other locations to interact with NOVA.</li>
+</ul>
