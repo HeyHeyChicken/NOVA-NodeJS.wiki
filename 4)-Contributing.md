@@ -61,4 +61,16 @@ We will learn how to create your first module.</p>
     </ul>
 </ul>
 <p>Not all of these files are necessary.</p>
-
+<h4>NOVA-Blank-Skill</h4>
+<h4>resources</h4>
+<h4>screenshots</h4>
+<h4>github-screenshot.jpg</h4>
+<h4>nova-icon.png</h4>
+<h4>nova-info.json</h4>
+<h4>nova-wallpaper.jpg</h4>
+<h4>src</h4>
+<h4>NOVA</h4>
+<h4>NOVA</h4>
+<h4>NOVA</h4>
+<h4>NOVA</h4>
+<h4>NOVA</h4>
