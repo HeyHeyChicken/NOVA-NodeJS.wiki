@@ -19,3 +19,4 @@ If you're not sure how to do it, ask us on <a href="https://discord.gg/pkWbhDn">
 <p>Your assistant is lacking in functionality? Can't find what you are looking for in the skills list or on GitHub?<br/>
 We will learn how to create your first module.</p>
 <h3>The blank skill</h3>
+<p>New skills are always welcome. A guide on how to create skills can be found in the <a href="/HeyHeyChicken/NOVA/wiki/5)-Skill-development">skills development section</a>.</p>
