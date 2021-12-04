@@ -1,3 +1,24 @@
+<h1>Intro</h1>
+<p>Skills are the applications that provide different functionality to users. Creating a skill requires at least some basic technical experience, some installation of NOVA, some idea of what your skill will do and how people will use it.</p>
+<h1>Technical Requirements</h1>
+<h2>JavaScript programming language</h2>
+<p>Skills for NOVA are written using the JavaScript programming language. A simple skill can be a great way for new developers to try JavaScript in a real project, while experienced programmers will quickly see the powerful possibilities available in a well-designed skill.</p>
+<p>If you're unfamiliar with the basics of JavaScript, check out one of the many online tutorials to get you started. If you are completely new to programming, you may want to take an introductory programming course.</p>
+<h2>Github account</h2>
+<p>Skills are hosted on <a href="https://github.com/">Github</a>, so you will need to create an account there if you don't already have one. It is good to have a basic understanding of the <a href="https://git-scm.com/video/get-going">Git basics</a> and <a href="https://guides.github.com/activities/hello-world/">GitHub basics</a>.</p>
+<h2>Running NOVA</h2>
+<h1>What makes a good Skill?</h1>
+<h2>Fulfilling a need the user has</h2>
+<h3>Having an easy to use voice interface</h3>
+<h3>NOVA's idiom</h3>
+<h1>Skill terminology</h1>
+<p>Make sure to check our Glossary to understand all the terms used in relation with skills.</p>
+
+
+
+
+
+
 <h1>The blank skill</h1>
 <p>We have created an empty skill for you which we have called "Blank Skill" which <a href="https://github.com/HeyHeyChicken/NOVA-Blank-Skill">you can find here</a>.<br/>It is from this skill that we will base our work.</p>
 <p>Here is the architecture of the skill that we will explain.</p>
