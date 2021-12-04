@@ -36,7 +36,7 @@
         </ul>
         <li><a href="#gitignore"><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/file.png"/>.gitignore</a></li>
         <li><a href="#license"><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/file.png"/>LICENSE</a></li>
-        <li><a href="#license"><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/file.png"/>package.json</a></li>
+        <li><a href="#packagejson"><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/file.png"/>package.json</a></li>
         <li><a href="#readmemd"><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/file.png"/>README.md</a></li>
     </ul>
 </ul>
