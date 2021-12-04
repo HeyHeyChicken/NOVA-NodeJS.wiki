@@ -5,7 +5,7 @@ Any help, whether in development, ergonomics, translation or ideas is welcome.</
 <a href="https://discord.gg/pkWbhDn"><img width=200 src="https://github.com/HeyHeyChicken/NOVA/raw/master/resources/join-us-discord.png" /></a>
 <h1>Promote</h1>
 <p>Do you like this project?<br/>
-Talk about it, get your friend to participate with you and <a href="https://github.com/HeyHeyChicken/NOVA/stargazers">put a star on your assistant</a> ⭐.</p>
+Talk about it, get your friend to participate with you and <a href="/HeyHeyChicken/NOVA/stargazers">put a star on your assistant</a> ⭐.</p>
 <h1>Core</h1>
 <h2>Translations</h2>
 <p>Currently, the assistant is translated into English 🇬🇧 and French 🇫🇷.<br/>
