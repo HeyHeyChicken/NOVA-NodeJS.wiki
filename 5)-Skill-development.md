@@ -7,12 +7,17 @@
 <h2>Github account</h2>
 <p>Skills are hosted on <a href="https://github.com/">Github</a>, so you will need to create an account there if you don't already have one. It is good to have a basic understanding of the <a href="https://git-scm.com/video/get-going">Git basics</a> and <a href="https://guides.github.com/activities/hello-world/">GitHub basics</a>.</p>
 <h2>Running NOVA</h2>
+<p>To test your skills, you will need to set up a NOVA device. Currently, NOVA can be installed  on a Windows, a Mac, an Ubuntu, a Raspberry...</p>
 <h1>What makes a good Skill?</h1>
 <h2>Fulfilling a need the user has</h2>
+<p>Good Skills meet one or more of the user's needs. Popular Skills are popular because people use them frequently - for instance, to set alarms, reminders, or to identify the time in other time zones. On the other hand, a Skill that, say, recites π to 100 digits might be pretty cool, but when was the last time you needed to know π to 100 digits? Contrast that with the last time you set a reminder on your phone.</p>
 <h3>Having an easy to use voice interface</h3>
-<h3>NOVA's idiom</h3>
+<p>Just like a web page with a thoughtfully-designed interface is much more pleasant to use, a Skill with a well-designed voice interface is a delight, not a chore, to use. You should anticipate the task the user is trying to accomplish, and how to make that as straightforward as possible.</p>
+<p>If you have an idea for a Skill, it's a great idea to join our <a href="https://discord.gg/pkWbhDn">Discord</a> and share what your plans are. You'll be able to get constructive and helpful feedback on your Skill from an experienced community.</p>
 <h1>Skill terminology</h1>
 <p>Make sure to check our Glossary to understand all the terms used in relation with skills.</p>
+
+
 
 
 
