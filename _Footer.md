@@ -1,1 +1,1 @@
-This documentation is very inspired by that of the <a href="https://docs.projectalice.io/">Alice</a> project, another very interesting voice assistant project :)
+This documentation is very inspired by that of the <a href="https://docs.projectalice.io/">Alice</a> project, another very interesting voice assistant project 😀 (Thx Psycho to inspire me)
