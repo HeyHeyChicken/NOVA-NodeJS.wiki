@@ -2,8 +2,6 @@
 <h1>The blank skill</h1>
 <p>We have created an empty skill for you which we have called "Blank Skill" which <a href="https://github.com/HeyHeyChicken/NOVA-Blank-Skill">you can find here</a>.<br/>It is from this skill that we will base our work.</p>
 <p>Here is the architecture of the skill that we will explain.</p>
-<ul>
-    <li><a href="#nova-blank-skill"><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/folder.png"/>NOVA-Blank-Skill</a></li>
     <ul>
         <li><a href="#resources"><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/folder.png"/>resources</a></li>
         <ul>
@@ -40,12 +38,18 @@
         <li><a href="#packagejson"><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/file.png"/>package.json</a></li>
         <li><a href="#readmemd"><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/file.png"/>README.md</a></li>
     </ul>
-</ul>
 <p>Not all of these files are necessary.</p>
-<h2><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/folder.png"/>NOVA-Blank-Skill</h2>
 <h2><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/folder.png"/>resources</h2>
+<p>This folder is not essential for the proper functioning of the skill. It will contain files used by the "Store" tab of the server's GUI.<br/>We still advise you to fill it in before publishing your skill.</p>
 <h2><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/folder.png"/>screenshots</h2>
+<p>This folder will contain all the images you want users to see when they select your skill in the "Store" tab of the server's GUI.<br/>
+It is important that you name them as follows: "1.jpg", "2.jpg", "3.jpg" ...</p>
+<p>We recommend that your images are all the same size.<br/>Your images will appear as a carousel (here in red).</p>
+<img width="500" src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/screenshots.jpg?raw=true" />
 <h2><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/file.png"/>github-screenshot.jpg</h2>
+<p>Usually, for a GitHub user to understand the usefulness of your skill, you are asked to provide a screenshot of your skill in action.<br/>
+This screenshot can be seen in the "README" file (here in red).</p>
+<img width="500" src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/GitHubScreenshot.jpg?raw=true" />
 <h2><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/file.png"/>nova-icon.png</h2>
 <h2><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/file.png"/>nova-info.json</h2>
 <h2><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/file.png"/>nova-wallpaper.jpg</h2>
