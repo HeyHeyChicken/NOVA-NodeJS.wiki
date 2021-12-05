@@ -1,4 +1,4 @@
-<p><b>Prerequisites</b>: If you haven't already, check out our <a href="./5)-Skill-development">Introduction to Skill development</a>. This walk through assumes you:</p>
+<p><b>Prerequisites</b>: If you haven't already, check out our <a href="./5)-Skill-development">Introduction to Skill development</a>.</p>
 <h1>The blank skill</h1>
 <p>We have created an empty skill for you which we have called "Blank Skill" which <a href="https://github.com/HeyHeyChicken/NOVA-Blank-Skill">you can find here</a>.<br/>It is from this skill that we will base our work.</p>
 <p>Here is the architecture of the skill that we will explain.</p>
