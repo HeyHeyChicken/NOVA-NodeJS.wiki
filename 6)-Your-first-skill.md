@@ -51,6 +51,8 @@ It is important that you name them as follows: "1.jpg", "2.jpg", "3.jpg" ...</p>
 This screenshot can be seen in the "README" file (here in red).</p>
 <img width="500" src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/GitHubScreenshot.jpg?raw=true" />
 <h2><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/file.png"/>nova-icon.png</h2>
+<p>This image represents the application icon visible in the store.</p>
+<img width="500" src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/NOVAIcon.jpg?raw=true" />
 <h2><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/file.png"/>nova-info.json</h2>
 <h2><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/file.png"/>nova-wallpaper.jpg</h2>
 <h2><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/folder.png"/>src</h2>
