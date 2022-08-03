@@ -2,8 +2,9 @@
 </p>
 
 What you need to install before:
-* [Node.js](https://nodejs.org/) (obligatory)
-* [Git](https://git-scm.com/) (advised)
+* [Node.js](https://nodejs.org/)
+* [npm](https://www.npmjs.com/)
+* [Git](https://git-scm.com/)
 
 <h1>Common setup instructions (Server & Client)</h1>
 <p>1) Download NOVA from GitHub with the following command:</p>
