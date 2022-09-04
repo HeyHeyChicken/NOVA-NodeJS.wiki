@@ -147,7 +147,38 @@ This screenshot can be seen in the "README" file (here in red).</p>
 <h2><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/file.png"/>client.js</h2>
 <p>This file will be executed by the server of a NOVA client.<br/>Among other things, you can add code that will transfer socket calls from the client to the NOVA server and vice versa.</p>
 <h2><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/file.png"/>index.js</h2>
-<p>This file will be executed by the server of NOVA.</p>
+<p>This file will be executed by the server of NOVA.<br/>In the following example, we define actions linked to previous utterances.</p>
+
+```javascript
+const LIBRARIES = {
+  Skill: require("../../../Libraries/Skill")
+};
+
+class Random extends LIBRARIES.Skill{
+  constructor(_main, _settings) {
+    super(_main, _settings);
+    const SELF = this;
+
+    this.Main.Manager.addAction("Random.dice", function(_intent, _socket){
+      _intent.Variables.result = SELF.Random(1, 6);
+      _intent.answer(_socket);
+    });
+
+    this.Main.Manager.addAction("Random.between", function(_intent, _socket){
+      _intent.Variables.result = SELF.Random(_intent.Variables.first, _intent.Variables.last);
+      _intent.answer(_socket);
+    });
+  }
+
+  Random(_first_number, _last_number){
+    const SMALLER = _first_number < _last_number ? _first_number : _last_number;
+    const BIGGER = _last_number > _first_number ? _last_number : _first_number;
+    return Math.floor(Math.random() * (BIGGER - (SMALLER - 1))) + SMALLER;
+  }
+}
+
+module.exports = Random;
+```
 <h2><img height=14 src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/Wiki/Icons/file.png"/>settings.json</h2>
 <p>This file will contain the user-editable settings for your skill.</p>
 
@@ -166,6 +197,6 @@ This screenshot can be seen in the "README" file (here in red).</p>
 <br/>
 <br/>
 <br/>
-<b>Do you need more information?</b>
+<b>Do you need more information?</b><br/>
 <b>Feel free to ask us questions on <a href="//discord.gg/pkWbhDn" rel="nofollow">Discord</a>.</b><br/>
 <a href="//discord.gg/pkWbhDn" rel="nofollow"><img src="https://github.com/HeyHeyChicken/NOVA/blob/master/resources/join-us-discord.png" alt="Discord" width="200"></a><br/>
